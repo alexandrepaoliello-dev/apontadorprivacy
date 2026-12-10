@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Política de Privacidade oficial do aplicativo Apontador Pro (Pointer Pro / Apuntador Pro), desenvolvido por Carvalho Soft.">
+    <title>Política de Privacidade | Apontador Pro — Carvalho Soft</title>
+    <style>
+        :root {
+            --construction-yellow: #FFD600;
+            --construction-yellow-soft: #FFF9DB;
+            --construction-black: #1A1A1A;
+            --steel-gray: #455A64;
+            --concrete-white: #F4F7F6;
+            --surface-white: #FFFFFF;
+            --text-primary: #1A1A1A;
+            --text-secondary: #455A64;
+            --border-color: #DCE3E6;
+            --success-green: #2E7D32;
+            --radius: 8px;
+            --shadow: 0 4px 14px rgba(26, 26, 26, 0.07);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background-color: var(--concrete-white);
+            color: var(--text-primary);
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Top Industrial Header */
+        .top-bar {
+            background-color: var(--construction-black);
+            color: var(--surface-white);
+            border-bottom: 4px solid var(--construction-yellow);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+        }
+
+        .top-bar-inner {
+            max-width: 920px;
+            margin: 0 auto;
+            padding: 16px 20px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .brand-badge {
+            width: 40px;
+            height: 40px;
+            border-radius: 6px;
+            background-color: var(--construction-yellow);
+            color: var(--construction-black);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-size: 1.2rem;
+            letter-spacing: -0.5px;
+            flex-shrink: 0;
+        }
+
+        .brand-text h1 {
+            font-size: 1.15rem;
+            font-weight: 900;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            line-height: 1.2;
+        }
+
+        .brand-text span {
+            display: block;
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: var(--construction-yellow);
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+        }
+
+        .lang-switcher {
+            display: inline-flex;
+            background: #2C2C2C;
+            padding: 4px;
+            border-radius: 6px;
+            gap: 4px;
+        }
+
+        .lang-btn {
+            border: none;
+            background: transparent;
+            color: #CCCCCC;
+            font-weight: 800;
+            font-size: 0.78rem;
+            padding: 6px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .lang-btn:hover {
+            color: var(--surface-white);
+        }
+
+        .lang-btn.active {
+            background-color: var(--construction-yellow);
+            color: var(--construction-black);
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 920px;
+            margin: 28px auto 60px;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero-card {
+            background: var(--surface-white);
+            border-radius: var(--radius);
+            padding: 28px;
+            box-shadow: var(--shadow);
+            border-left: 6px solid var(--construction-yellow);
+            margin-bottom: 24px;
+        }
+
+        .meta-pill {
+            display: inline-block;
+            background: var(--construction-black);
+            color: var(--construction-yellow);
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            padding: 4px 10px;
+            border-radius: 4px;
+            margin-bottom: 12px;
+        }
+
+        .hero-card h2 {
+            font-size: 1.75rem;
+            font-weight: 900;
+            color: var(--construction-black);
+            margin-bottom: 10px;
+            line-height: 1.25;
+        }
+
+        .hero-card p {
+            color: var(--text-secondary);
+            font-size: 1rem;
+        }
+
+        /* Quick Summary Grid (UX TL;DR) */
+        .summary-section {
+            margin-bottom: 28px;
+        }
+
+        .section-eyebrow {
+            font-size: 0.78rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: var(--steel-gray);
+            margin-bottom: 12px;
+        }
+
+        .summary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+            gap: 14px;
+        }
+
+        .summary-card {
+            background: var(--surface-white);
+            border: 1px solid var(--border-color);
+            border-top: 4px solid var(--construction-black);
+            border-radius: var(--radius);
+            padding: 18px;
+            box-shadow: var(--shadow);
+        }
+
+        .summary-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 34px;
+            height: 34px;
+            border-radius: 6px;
+            background: var(--construction-yellow-soft);
+            border: 1px solid var(--construction-yellow);
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+
+        .summary-card h3 {
+            font-size: 0.95rem;
+            font-weight: 800;
+            margin-bottom: 6px;
+            color: var(--construction-black);
+        }
+
+        .summary-card p {
+            font-size: 0.86rem;
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+
+        /* Policy Content Sections */
+        .policy-card {
+            background: var(--surface-white);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 28px;
+            margin-bottom: 18px;
+            border: 1px solid var(--border-color);
+        }
+
+        .policy-card h3 {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.18rem;
+            font-weight: 900;
+            color: var(--construction-black);
+            margin-bottom: 14px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--concrete-white);
+        }
+
+        .step-num {
+            background: var(--construction-black);
+            color: var(--construction-yellow);
+            font-size: 0.78rem;
+            font-weight: 900;
+            padding: 3px 8px;
+            border-radius: 4px;
+        }
+
+        .policy-card p {
+            margin-bottom: 12px;
+            color: #2B3438;
+            font-size: 0.96rem;
+        }
+
+        .policy-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .policy-card ul {
+            margin: 10px 0 12px 20px;
+        }
+
+        .policy-card li {
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+            color: #2B3438;
+        }
+
+        /* Permissions Table */
+        .table-wrap {
+            overflow-x: auto;
+            margin-top: 12px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+        }
+
+        th {
+            background: var(--construction-black);
+            color: var(--construction-yellow);
+            text-align: left;
+            padding: 10px 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+            font-size: 0.76rem;
+            letter-spacing: 0.5px;
+        }
+
+        td {
+            padding: 12px;
+            border-bottom: 1px solid var(--border-color);
+            vertical-align: top;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        .highlight-box {
+            background: var(--construction-yellow-soft);
+            border-left: 4px solid var(--construction-yellow);
+            padding: 14px 16px;
+            border-radius: 4px;
+            margin-top: 12px;
+            font-size: 0.9rem;
+            color: var(--construction-black);
+        }
+
+        /* Contact CTA */
+        .contact-card {
+            background: var(--construction-black);
+            color: var(--surface-white);
+            border-radius: var(--radius);
+            padding: 28px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            margin-top: 28px;
+        }
+
+        .contact-card h3 {
+            font-size: 1.25rem;
+            font-weight: 900;
+            color: var(--construction-yellow);
+            margin-bottom: 6px;
+        }
+
+        .contact-card p {
+            font-size: 0.92rem;
+            color: #E0E0E0;
+            max-width: 540px;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            background: var(--construction-yellow);
+            color: var(--construction-black);
+            font-weight: 900;
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            letter-spacing: 0.3px;
+            transition: transform 0.15s ease;
+        }
+
+        .contact-btn:hover {
+            transform: translateY(-1px);
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.82rem;
+            color: var(--steel-gray);
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+        }
+
+        [data-lang] {
+            display: none;
+        }
+
+        [data-lang].visible {
+            display: block;
+        }
+
+        @media (max-width: 600px) {
+            .hero-card, .policy-card, .contact-card {
+                padding: 20px;
+            }
+            .hero-card h2 {
+                font-size: 1.4rem;
+            }
+            .contact-btn {
+                width: 100%;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header class="top-bar">
+    <div class="top-bar-inner">
+        <div class="brand">
+            <div class="brand-badge" aria-hidden="true">AP</div>
+            <div class="brand-text">
+                <h1>Apontador Pro</h1>
+                <span>Carvalho Soft • Privacy &amp; Data Protection</span>
+            </div>
+        </div>
+        <nav class="lang-switcher" aria-label="Selecionar idioma">
+            <button type="button" class="lang-btn active" onclick="setLang('pt')" id="btn-pt">PT</button>
+            <button type="button" class="lang-btn" onclick="setLang('en')" id="btn-en">EN</button>
+            <button type="button" class="lang-btn" onclick="setLang('es')" id="btn-es">ES</button>
+        </nav>
+    </div>
+</header>
+
+<!-- ==================== PORTUGUÊS (PT-BR) ==================== -->
+<main class="container" data-lang="pt">
+    <section class="hero-card">
+        <span class="meta-pill">Última atualização: Dezembro de 2026</span>
+        <h2>Política de Privacidade</h2>
+        <p>
+            A <strong>Carvalho Soft</strong> desenvolveu o aplicativo <strong>Apontador Pro</strong>
+            (pacote <code>com.carvalho.apontador</code>) com arquitetura <strong>Offline-First</strong>:
+            seus apontamentos de obra pertencem exclusivamente a você e permanecem sob seu controle direto no seu dispositivo.
+        </p>
+    </section>
+
+    <section class="summary-section" aria-label="Resumo rápido de privacidade">
+        <div class="section-eyebrow">Resumo Rápido em 30 Segundos</div>
+        <div class="summary-grid">
+            <div class="summary-card">
+                <div class="summary-icon" aria-hidden="true">📱</div>
+                <h3>100% Armazenamento Local</h3>
+                <p>Contratos, turmas, colaboradores e valores ficam gravados apenas no banco de dados interno do seu aparelho.</p>
+            </div>
+            <div class="summary-card">
+                <div class="summary-icon" aria-hidden="true">🛡️</div>
+                <h3>Sem Coleta Oculta</h3>
+                <p>Não exigimos cadastro, não exibimos anúncios e não enviamos seus apontamentos para servidores da Carvalho Soft.</p>
+            </div>
+            <div class="summary-card">
+                <div class="summary-icon" aria-hidden="true">💳</div>
+                <h3>Pagamentos via Google Play</h3>
+                <p>Assinaturas são processadas pelo Google Play Billing. Nunca temos acesso aos dados do seu cartão.</p>
+            </div>
+            <div class="summary-card">
+                <div class="summary-icon" aria-hidden="true">🗑️</div>
+                <h3>Exclusão Imediata</h3>
+                <p>Você pode editar ou apagar turmas e registros a qualquer momento dentro do próprio aplicativo.</p>
+            </div>
+        </div>
+    </section>
+
+    <article class="policy-card">
+        <h3><span class="step-num">01</span> Identificação do Desenvolvedor</h3>
+        <p>
+            Esta Política de Privacidade aplica-se ao aplicativo móvel <strong>Apontador Pro</strong> (também distribuído internacionalmente como <em>Pointer Pro</em> e <em>Apuntador Pro</em>), desenvolvido e mantido por <strong>Carvalho Soft</strong>.
+        </p>
+        <p>
+            Para dúvidas, solicitações relacionadas à proteção de dados ou suporte técnico, nosso canal oficial de contato é:
+            <a href="mailto:carvalhosoft.support@gmail.com"><strong>carvalhosoft.support@gmail.com</strong></a>.
+        </p>
+    </article>
+
+    <article class="policy-card">
+        <h3><span class="step-num">02</span> Dados Inseridos e Armazenamento Local</h3>
+        <p>
+            O <strong>Apontador Pro</strong> funciona sem criação de conta e sem servidores externos próprios. Todas as informações inseridas durante o uso cotidiano são armazenadas <strong>exclusivamente no armazenamento interno privado do seu dispositivo Android</strong> (banco de dados local SQLite/Room e preferências locais):
+        </p>
+        <ul>
+            <li><strong>Dados operacionais de obras:</strong> identificação de contrato/obra, nome da turma/equipe, nomes de colaboradores, funções, status de presença/ausência, valores de diárias, descontos e observações técnicas.</li>
+            <li><strong>Preferências de uso:</strong> idioma selecionado (Português, Inglês ou Espanhol), símbolo monetário configurado e registro temporal de início do período de avaliação gratuita de 30 dias no dispositivo.</li>
+        </ul>
+        <div class="highlight-box">
+            <strong>Nota sobre Backup do Sistema Android:</strong> Caso o recurso nativo de backup automático do Android (Google Drive) esteja habilitado nas configurações do seu aparelho, o sistema operacional poderá incluir os dados locais do aplicativo no backup criptografado da sua própria conta Google, sob gestão exclusiva do usuário e da Google LLC, sem qualquer acesso por parte da Carvalho Soft.
+        </div>
+    </article>
+
+    <article class="policy-card">
+        <h3><span class="step-num">03</span> Permissões do Dispositivo e Finalidades</h3>
+        <p>Solicitamos apenas as permissões estritamente necessárias para executar funcionalidades acionadas por você:</p>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Permissão / Recurso</th>
+                        <th>Quando é utilizado</th>
+                        <th>Tratamento Técnico</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Reconhecimento de Voz / Microfone</strong><br><code>RECORD_AUDIO</code></td>
+                        <td>Somente quando você toca voluntariamente no botão de microfone em um campo de texto.</td>
+                        <td>Aciona o serviço nativo de ditado por voz do sistema Android para converter fala em texto. A Carvalho Soft não grava, não armazena nem recebe arquivos de áudio.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Arquivos / Exportação</strong><br><code>FileProvider</code> &amp; Armazenamento</td>
+                        <td>Somente quando você toca nos botões de exportação de relatório <strong>PDF</strong> ou planilha <strong>CSV</strong>.</td>
+                        <td>Os arquivos são gerados localmente no diretório dedicado do aplicativo e compartilhados apenas com o destino que você escolher no menu nativo do Android (ex.: WhatsApp, E-mail, Drive).</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Faturamento Google Play</strong><br><code>com.android.vending.BILLING</code></td>
+                        <td>Ao consultar o status da assinatura Pro ou iniciar a contratação mensal após/durante o período de avaliação.</td>
+                        <td>Comunicação segura via biblioteca oficial Google Play Billing para validar o status da assinatura vinculada à sua conta da Google Play Store.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </article>
+
+    <article class="policy-card">
+        <h3><span class="step-num">04</span> Período de Teste, Assinaturas e Pagamentos</h3>
+        <p>
+            O aplicativo oferece um período inicial de avaliação gratuita de 30 dias sem exigir cadastro prévio de cartão de crédito.
+        </p>
+        <p>
+            Caso você opte por assinar a versão <strong>Pro</strong>, todo o processamento financeiro, cobrança recorrente e gestão de cancelamento são realizados diretamente pelo <strong>Google Play Billing System (Google LLC)</strong>. A <strong>Carvalho Soft</strong> não coleta, não visualiza nem armazena números de cartão de crédito, dados bancários, CPF ou endereço de faturamento, recebendo do Google Play apenas a confirmação técnica do status ativo ou inativo da assinatura.
+        </p>
+        <p>
+            Você pode gerenciar ou cancelar sua assinatura a qualquer momento diretamente na <strong>Google Play Store &gt; Pagamentos e assinaturas &gt; Assinaturas</strong>.
+        </p>
+    </article>
+
+    <article class="policy-card">
+        <h3><span class="step-num">05</span> Compartilhamento de Dados e Serviços de Terceiros</h3>
+        <p>
+            A <strong>Carvalho Soft não vende, não aluga, não comercializa e não compartilha</strong> seus dados pessoais ou apontamentos de obras com terceiros, redes de anúncios ou corretores de dados. O aplicativo não contém SDKs de publicidade nem rastreadores comportamentais.
+        </p>
+        <p>Os dados só saem do seu dispositivo em duas situações controladas pelo próprio usuário ou pelo sistema operacional:</p>
+        <ul>
+            <li><strong>Compartilhamento voluntário de relatórios:</strong> quando você exporta e envia um arquivo PDF ou CSV para terceiros utilizando outro aplicativo instalado no seu celular.</li>
+            <li><strong>Serviços essenciais da plataforma Android:</strong> Google Play Services / Google Play Billing (para validação de compras) e o provedor de reconhecimento de fala configurado no seu aparelho Android, sujeitos à <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidade do Google</a>.</li>
+        </ul>
+    </article>
+
+    <article class="policy-card">
+        <h3><span class="step-num">06</span> Retenção, Controle e Exclusão de Dados</h3>
+        <p>Como todos os registros residem localmente no seu aparelho, você possui controle imediato sobre o ciclo de vida das informações:</p>
+        <ul>
+            <li><strong>Exclusão seletiva no app:</strong> remova colaboradores individuais usando o botão de lixeira no cartão do colaborador, ou apague turmas inteiras acessando o ícone de <em>Histórico (Turmas Salvas)</em> no topo da tela.</li>
+            <li><strong>Exclusão total:</strong> limpe os dados do aplicativo nas <em>Configurações do Android &gt; Aplicativos &gt; Apontador Pro &gt; Armazenamento &gt; Limpar dados</em> ou desinstale o aplicativo para remover permanentemente o banco de dados local.</li>
+        </ul>
+    </article>
+
+    <article class="policy-card">
+        <h3><span class="step-num">07</span> Segurança, Direitos do Titular (LGPD / GDPR) e Público-Alvo</h3>
+        <p>
+            <strong>Segurança:</strong> O aplicativo utiliza o isolamento nativo de área restrita (<em>sandbox</em>) do sistema Android e o compartilhamento seguro via <code>FileProvider</code> com permissões temporárias de leitura restritas aos arquivos que você decide exportar. Recomendamos manter seu aparelho protegido por senha ou biometria.
+        </p>
+        <p>
+            <strong>Seus Direitos (LGPD — Lei nº 13.709/2018 e GDPR):</strong> Você tem direito à transparência, acesso, retificação, portabilidade (disponível nativamente via exportação CSV/PDF) e eliminação dos dados. Como não mantemos cópias dos seus registros em servidores próprios, esses direitos podem ser exercidos diretamente por você na interface do app, estando nossa equipe sempre à disposição pelo e-mail de suporte para qualquer esclarecimento adicional.
+        </p>
+        <p>
+            <strong>Privacidade Infantil:</strong> O Apontador Pro é uma ferramenta profissional voltada à gestão de obras e equipes de construção civil, não sendo direcionado a crianças ou menores de 13 anos.
+        </p>
+    </article>
+
+    <article class="policy-card">
+        <h3><span class="step-num">08</span> Alterações nesta Política de Privacidade</h3>
+        <p>
+            Podemos atualizar esta Política periodicamente para refletir melhorias no aplicativo ou novas exigências legais e regulatórias. Sempre que houver alterações relevantes, atualizaremos a data de revisão no topo desta página. Recomendamos a consulta periódica deste documento através do botão <em>Política de Privacidade</em> disponível nas Configurações do aplicativo.
+        </p>
+    </article>
+
+    <section class="contact-card">
+        <div>
+            <h3>Ficou com alguma dúvida sobre sua privacidade?</h3>
+            <p>Fale diretamente com a equipe da <strong>Carvalho Soft</strong>. Respondemos solicitações de suporte e privacidade com transparência e agilidade.</p>
+        </div>
+        <a class="contact-btn" href="mailto:carvalhosoft.support@gmail.com?subject=Privacidade%20-%20Apontador%20Pro">
+            carvalhosoft.support@gmail.com
+        </a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 <strong>Carvalho Soft</strong>. Todos os direitos reservados. • Aplicativo <strong>Apontador Pro</strong></p>
+    </footer>
+</main>
+
+<!-- ==================== ENGLISH (EN) ==================== -->
+<main class="container" data-lang="en">
+    <section class="hero-card">
+        <span class="meta-pill">Last updated: December 2026</span>
+        <h2>Privacy Policy</h2>
+        <p>
+            <strong>Carvalho Soft</strong> built <strong>Pointer Pro / Apontador Pro</strong>
+            (package <code>com.carvalho.apontador</code>) with an <strong>Offline-First</strong> architecture:
+            your construction site records belong exclusively to you and stay directly under your control on your device.
+        </p>
+    </section>
+
+    <section class="summary-section" aria-label="Quick privacy summary">
+        <div class="section-eyebrow">30-Second Quick Summary</div>
+        <div class="summary-grid">
+            <div class="summary-card">
+                <div class="summary-icon" aria-hidden="true">📱</div>
+                <h3>100% Local Storage</h3>
+                <p>Projects, crews, workers, and daily rates are stored exclusively inside your device's internal database.</p>
+            </div>
+            <div class="summary-card">
+                <div class="summary-icon" aria-hidden="true">🛡️</div>
+                <h3>Zero Hidden Tracking</h3>
+                <p>No account required, no ads, and no transmission of your work logs to Carvalho Soft servers.</p>
+            </div>
+            <div class="summary-card">
+                <div class="summary-icon" aria-hidden="true">💳</div>
+                <h3>Google Play Billing</h3>
+                <p>Subscriptions are securely handled by Google Play. We never see or store your credit card details.</p>
+            </div>
+            <div class="summary-card">
+                <div class="summary-icon" aria-hidden="true">🗑️</div>
+                <h3>Instant Deletion</h3>
+                <p>Edit or permanently delete crews and worker entries anytime directly inside the app.</p>
+            </div>
+        </div>
+    </section>
+
+    <article class="policy-card">
+        <h3><span class="step-num">01</span> Developer Information</h3>
+        <p>
+            This Privacy Policy applies to the mobile application <strong>Pointer Pro</strong> (also distributed as <em>Apontador Pro</em> and <em>Apuntador Pro</em>), developed and published by <strong>Carvalho Soft</strong>.
+        </p>
+        <p>
+            For any questions, privacy inquiries, or technical support, please contact us at:
+            <a href="mailto:carvalhosoft.support@gmail.com"><strong>carvalhosoft.support@gmail.com</strong></a>.
+        </p>
+    </article>
+
+    <article class="policy-card">
+        <h3><span class="step-num">02</span> User-Entered Data &amp; Local Storage</h3>
+        <p>
+            <strong>Pointer Pro</strong> operates without user registration or external proprietary servers. All data entered while using the app is stored <strong>exclusively in your Android device's private internal storage</strong> (local SQLite/Room database and local preferences):
+        </p>
+        <ul>
+            <li><strong>Operational project records:</strong> contract/project name, crew/team identifier, worker names, roles/positions, attendance status, daily rates, discounts, and technical notes.</li>
+            <li><strong>App preferences:</strong> selected language (Portuguese, English, or Spanish), currency symbol, and the local start timestamp of the 30-day free trial period.</li>
+        </ul>
+        <div class="highlight-box">
+            <strong>Android System Auto-Backup Note:</strong> If Android's native Auto Backup (Google Drive) is enabled in your device settings, the operating system may include local app data within your personal encrypted Google account backup, managed solely by you and Google LLC, with no access by Carvalho Soft.
+        </div>
+    </article>
+
+    <article class="policy-card">
+        <h3><span class="step-num">03</span> Device Permissions &amp; Purpose</h3>
+        <p>We request only the permissions strictly necessary to run features explicitly triggered by you:</p>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Permission / Feature</th>
+                        <th>When It Is Used</th>
+                        <th>Technical Handling</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Voice Input / Microphone</strong><br><code>RECORD_AUDIO</code></td>
+                        <td>Only when you voluntarily tap the microphone icon inside an input field.</td>
+                        <td>Invokes Android's native speech-to-text recognizer to transcribe speech into text. Carvalho Soft does not record, store, or receive audio files.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Files / Report Export</strong><br><code>FileProvider</code> &amp; Storage</td>
+                        <td>Only when you tap the <strong>PDF</strong> or <strong>CSV</strong> export buttons.</td>
+                        <td>Files are generated locally inside the app's dedicated directory and shared solely with the target app you select in Android's share sheet (e.g., WhatsApp, Email, Drive).</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Google Play Billing</strong><br><code>com.android.vending.BILLING</code></td>
+                        <td>When verifying subscription status or purchasing the monthly Pro plan.</td>
+                        <td>Secure communication via the official Google Play Billing Library to verify subscription entitlement tied to your Google Play account.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </article>
+
+    <article class="policy-card">
+        <h3><span class="step-num">04</span> Free Trial, Subscriptions &amp; Payments</h3>
+        <p>
+            The app provides a 30-day free trial period on your device without requiring a credit card upfront.
+        </p>
+        <p>
+            If you choose to subscribe to the <strong>Pro</strong> plan, all payment processing, recurring billing, and cancellations are handled directly by the <strong>Google Play Billing System (Google LLC)</strong>. <strong>Carvalho Soft</strong> never collects, views, or stores your credit card number, bank information, or billing address, receiving only a technical purchase status token from Google Play.
+        </p>
+        <p>
+            You can manage or cancel your subscription anytime in <strong>Google Play Store &gt; Payments &amp; subscriptions &gt; Subscriptions</strong>.
+        </p>
+    </article>
+
+    <article class="policy-card">
+        <h3><span class="step-num">05</span> Data Sharing &amp; Third-Party Services</h3>
+        <p>
+            <strong>Carvalho Soft does not sell, rent, trade, or share</strong> your personal information or project logs with third parties, advertising networks, or data brokers. The app contains no advertising SDKs or behavioral analytics trackers.
+        </p>
+        <p>Information leaves your device only in two situations controlled by you or your operating system:</p>
+        <ul>
+            <li><strong>User-initiated report sharing:</strong> when you export and send a PDF or CSV report through another app chosen by you.</li>
+            <li><strong>Core Android platform services:</strong> Google Play Services / Google Play Billing (for subscription verification) and your device's configured speech recognition service, governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.</li>
+        </ul>
+    </article>
+
+    <article class="policy-card">
+        <h3><span class="step-num">06</span> Data Retention, Control &amp; Deletion</h3>
+        <p>Because all records live locally on your device, you have full, immediate control over your data:</p>
+        <ul>
+            <li><strong>Selective deletion in-app:</strong> delete individual worker cards via the trash icon, or remove entire saved crews from the <em>History (Saved Teams)</em> dialog in the top bar.</li>
+            <li><strong>Complete deletion:</strong> clear app storage under <em>Android Settings &gt; Apps &gt; Pointer Pro &gt; Storage &gt; Clear storage</em> or uninstall the application to permanently erase the local database.</li>
+        </ul>
+    </article>
+
+    <article class="policy-card">
+        <h3><span class="step-num">07</span> Security, Privacy Rights (GDPR / LGPD / CCPA) &amp; Children's Privacy</h3>
+        <p>
+            <strong>Security:</strong> The app relies on Android's native application sandboxing and scoped temporary URI permissions via <code>FileProvider</code> when exporting files. We recommend keeping your device protected with a screen lock or biometrics.
+        </p>
+        <p>
+            <strong>Your Privacy Rights:</strong> You have the right to access, rectify, export/port (natively supported via CSV and PDF export), and erase your data. Since Carvalho Soft does not store copies of your records on external servers, you can exercise these controls directly within the app or reach out to our support email for assistance.
+        </p>
+        <p>
+            <strong>Children's Privacy:</strong> Pointer Pro is a professional construction management utility and is not directed at children under the age of 13.
+        </p>
+    </article>
+
+    <article class="policy-card">
+        <h3><span class="step-num">08</span> Changes to This Privacy Policy</h3>
+        <p>
+            We may update this Privacy Policy from time to time to reflect app improvements or legal requirements. Any updates will be posted on this page with a revised effective date at the top.
+        </p>
+    </article>
+
+    <section class="contact-card">
+        <div>
+            <h3>Questions about your privacy?</h3>
+            <p>Contact the <strong>Carvalho Soft</strong> team directly. We respond promptly and transparently to all support and data protection inquiries.</p>
+        </div>
+        <a class="contact-btn" href="mailto:carvalhosoft.support@gmail.com?subject=Privacy%20-%20Pointer%20Pro">
+            carvalhosoft.support@gmail.com
+        </a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 <strong>Carvalho Soft</strong>. All rights reserved. • <strong>Pointer Pro / Apontador Pro</strong></p>
+    </footer>
+</main>
+
+<!-- ==================== ESPAÑOL (ES) ==================== -->
+<main class="container" data-lang="es">
+    <section class="hero-card">
+        <span class="meta-pill">Última actualización: Diciembre de 2026</span>
+        <h2>Política de Privacidad</h2>
+        <p>
+            <strong>Carvalho Soft</strong> desarrolló la aplicación <strong>Apuntador Pro / Apontador Pro</strong>
+            (paquete <code>com.carvalho.apontador</code>) con arquitectura <strong>Offline-First</strong>:
+            sus registros de obra le pertenecen exclusivamente a usted y permanecen bajo su control directo en su dispositivo.
+        </p>
+    </section>
+
+    <section class="summary-section" aria-label="Resumen rápido de privacidad">
+        <div class="section-eyebrow">Resumen Rápido en 30 Segundos</div>
+        <div class="summary-grid">
+            <div class="summary-card">
+                <div class="summary-icon" aria-hidden="true">📱</div>
+                <h3>100% Almacenamiento Local</h3>
+                <p>Obras, grupos, colaboradores y valores se guardan únicamente en la base de datos interna de su teléfono.</p>
+            </div>
+            <div class="summary-card">
+                <div class="summary-icon" aria-hidden="true">🛡️</div>
+                <h3>Sin Recolección Oculta</h3>
+                <p>No requerimos registro de cuenta, no mostramos anuncios ni enviamos sus datos a servidores de Carvalho Soft.</p>
+            </div>
+            <div class="summary-card">
+                <div class="summary-icon" aria-hidden="true">💳</div>
+                <h3>Pagos vía Google Play</h3>
+                <p>Las suscripciones son procesadas por Google Play Billing. Nunca accedemos a los datos de su tarjeta.</p>
+            </div>
+            <div class="summary-card">
+                <div class="summary-icon" aria-hidden="true">🗑️</div>
+                <h3>Eliminación Inmediata</h3>
+                <p>Puede editar o borrar grupos y registros en cualquier momento directamente desde la aplicación.</p>
+            </div>
+        </div>
+    </section>
+
+    <article class="policy-card">
+        <h3><span class="step-num">01</span> Identificación del Desarrollador</h3>
+        <p>
+            Esta Política de Privacidad se aplica a la aplicación móvil <strong>Apuntador Pro</strong> (también distribuida como <em>Apontador Pro</em> y <em>Pointer Pro</em>), desarrollada y mantenida por <strong>Carvalho Soft</strong>.
+        </p>
+        <p>
+            Para consultas sobre privacidad, protección de datos o soporte técnico, nuestro correo oficial de contacto es:
+            <a href="mailto:carvalhosoft.support@gmail.com"><strong>carvalhosoft.support@gmail.com</strong></a>.
+        </p>
+    </article>
+
+    <article class="policy-card">
+        <h3><span class="step-num">02</span> Datos Ingresados y Almacenamiento Local</h3>
+        <p>
+            <strong>Apuntador Pro</strong> funciona sin creación de cuentas ni servidores externos propios. Toda la información ingresada se almacena <strong>exclusivamente en el almacenamiento interno privado de su dispositivo Android</strong> (base de datos local SQLite/Room y preferencias locales):
+        </p>
+        <ul>
+            <li><strong>Datos operativos de obra:</strong> contrato/obra, nombre del grupo/equipo, nombres de colaboradores, funciones, asistencia, valores diarios, descuentos y observaciones técnicas.</li>
+            <li><strong>Preferencias de uso:</strong> idioma seleccionado (Portugués, Inglés o Español), símbolo de moneda y marca de tiempo local del período de prueba gratuito de 30 días.</li>
+        </ul>
+        <div class="highlight-box">
+            <strong>Nota sobre Copia de Seguridad de Android:</strong> Si tiene activada la copia de seguridad automática de Android (Google Drive) en los ajustes de su teléfono, el sistema operativo puede incluir los datos locales de la app en el respaldo cifrado de su propia cuenta de Google, gestionado únicamente por usted y Google LLC, sin acceso por parte de Carvalho Soft.
+        </div>
+    </article>
+
+    <article class="policy-card">
+        <h3><span class="step-num">03</span> Permisos del Dispositivo y Finalidad</h3>
+        <p>Solicitamos únicamente los permisos estrictamente necesarios para ejecutar funciones activadas por usted:</p>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Permiso / Función</th>
+                        <th>Cuándo se utiliza</th>
+                        <th>Tratamiento Técnico</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Dictado por Voz / Micrófono</strong><br><code>RECORD_AUDIO</code></td>
+                        <td>Solo cuando usted toca voluntariamente el icono de micrófono en un campo de texto.</td>
+                        <td>Utiliza el servicio nativo de reconocimiento de voz de Android para convertir voz en texto. Carvalho Soft no graba, almacena ni recibe archivos de audio.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Archivos / Exportación</strong><br><code>FileProvider</code> y Almacenamiento</td>
+                        <td>Solo cuando toca los botones para exportar reportes en <strong>PDF</strong> o <strong>CSV</strong>.</td>
+                        <td>Los archivos se generan localmente en el directorio privado de la app y se comparten únicamente con la aplicación que usted elija (WhatsApp, Correo, Drive, etc.).</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Facturación de Google Play</strong><br><code>com.android.vending.BILLING</code></td>
+                        <td>Al verificar el estado de la suscripción Pro o contratar el plan mensual.</td>
+                        <td>Comunicación segura mediante Google Play Billing Library para validar el estado de la suscripción asociada a su cuenta de Google Play.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </article>
+
+    <article class="policy-card">
+        <h3><span class="step-num">04</span> Período de Prueba, Suscripciones y Pagos</h3>
+        <p>
+            La aplicación ofrece un período de prueba gratuito de 30 días sin requerir tarjeta de crédito por adelantado.
+        </p>
+        <p>
+            Si decide activar la suscripción <strong>Pro</strong>, todo el procesamiento de pagos, cobros recurrentes y cancelaciones se realiza directamente a través de <strong>Google Play Billing System (Google LLC)</strong>. <strong>Carvalho Soft</strong> no recopila, visualiza ni almacena números de tarjetas de crédito ni datos bancarios.
+        </p>
+        <p>
+            Puede administrar o cancelar su suscripción en cualquier momento desde <strong>Google Play Store &gt; Pagos y suscripciones &gt; Suscripciones</strong>.
+        </p>
+    </article>
+
+    <article class="policy-card">
+        <h3><span class="step-num">05</span> Uso Compartido de Datos y Servicios de Terceros</h3>
+        <p>
+            <strong>Carvalho Soft no vende, alquila, comercializa ni comparte</strong> sus datos personales o registros de obra con terceros, redes publicitarias ni intermediarios de datos. La aplicación no contiene anuncios ni rastreadores ocultos.
+        </p>
+        <ul>
+            <li><strong>Uso compartido voluntario:</strong> cuando usted exporta y envía un archivo PDF o CSV mediante otra aplicación de su dispositivo.</li>
+            <li><strong>Servicios esenciales de Android:</strong> Google Play Services / Google Play Billing y el motor de reconocimiento de voz del dispositivo, regidos por la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidad de Google</a>.</li>
+        </ul>
+    </article>
+
+    <article class="policy-card">
+        <h3><span class="step-num">06</span> Retención, Control y Eliminación de Datos</h3>
+        <p>Al almacenarse localmente en su dispositivo, usted mantiene el control total e inmediato sobre sus datos:</p>
+        <ul>
+            <li><strong>Eliminación selectiva en la app:</strong> elimine colaboradores individuales con el botón de papelera o borre grupos completos desde el icono de <em>Historial (Grupos Guardados)</em>.</li>
+            <li><strong>Eliminación total:</strong> borre los datos de la app en <em>Ajustes de Android &gt; Aplicaciones &gt; Apuntador Pro &gt; Almacenamiento &gt; Borrar datos</em> o desinstale la aplicación.</li>
+        </ul>
+    </article>
+
+    <article class="policy-card">
+        <h3><span class="step-num">07</span> Seguridad, Derechos del Usuario y Menores de Edad</h3>
+        <p>
+            <strong>Seguridad:</strong> La aplicación utiliza el aislamiento nativo (<em>sandbox</em>) de Android y permisos temporales seguros mediante <code>FileProvider</code> al exportar reportes. Recomendamos proteger su teléfono con bloqueo de pantalla o biometría.
+        </p>
+        <p>
+            <strong>Sus Derechos:</strong> Usted tiene derecho de acceso, rectificación, portabilidad (exportación nativa a CSV y PDF) y eliminación de sus datos directamente desde la aplicación, pudiendo contactarnos en cualquier momento para asistencia adicional.
+        </p>
+        <p>
+            <strong>Privacidad de Menores:</strong> Apuntador Pro es una herramienta profesional para la gestión de obras y no está dirigida a menores de 13 años.
+        </p>
+    </article>
+
+    <article class="policy-card">
+        <h3><span class="step-num">08</span> Cambios en esta Política de Privacidad</h3>
+        <p>
+            Podemos actualizar esta Política periódicamente para reflejar mejoras en la aplicación o requisitos legales. Publicaremos cualquier actualización en esta página actualizando la fecha de revisión superior.
+        </p>
+    </article>
+
+    <section class="contact-card">
+        <div>
+            <h3>¿Tiene alguna pregunta sobre su privacidad?</h3>
+            <p>Comuníquese directamente con el equipo de <strong>Carvalho Soft</strong>. Atendemos consultas de soporte y privacidad con rapidez y transparencia.</p>
+        </div>
+        <a class="contact-btn" href="mailto:carvalhosoft.support@gmail.com?subject=Privacidad%20-%20Apuntador%20Pro">
+            carvalhosoft.support@gmail.com
+        </a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 <strong>Carvalho Soft</strong>. Todos los derechos reservados. • <strong>Apuntador Pro / Apontador Pro</strong></p>
+    </footer>
+</main>
+
+<script>
+    function setLang(lang) {
+        var supported = ['pt', 'en', 'es'];
+        if (supported.indexOf(lang) === -1) lang = 'pt';
+
+        document.querySelectorAll('[data-lang]').forEach(function (el) {
+            el.classList.toggle('visible', el.getAttribute('data-lang') === lang);
+        });
+
+        supported.forEach(function (code) {
+            var btn = document.getElementById('btn-' + code);
+            if (btn) btn.classList.toggle('active', code === lang);
+        });
+
+        document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang;
+    }
+
+    (function initLang() {
+        var params = new URLSearchParams(window.location.search);
+        var queryLang = (params.get('lang') || '').toLowerCase().slice(0, 2);
+        var browserLang = (navigator.language || 'pt').toLowerCase().slice(0, 2);
+        setLang(queryLang || browserLang);
+    })();
+</script>
+
+</body>
+</html>
